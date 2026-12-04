@@ -42,7 +42,7 @@ Other public work:
 
 - [cursor-private-git](https://github.com/bee-hive-oss/cursor-private-git) helps you run Cursor cloud agents against a self-hosted Forgejo server, through Cloudflare Tunnel and Access.
 
-- [unwindowed](https://github.com/bee-hive-oss/unwindowed) is a public repository in this organization. Its README on main is empty, so this page does not describe it further.
+- [unwindowed](https://github.com/bee-hive-oss/unwindowed) helps people move from Windows to Linux. A scanner lists a PC's hardware and apps, then checks them against a knowledge base of tested Linux compatibility notes and fixes. It is at v0.1.0 and not released yet.
 
 ## In progress / coming soon
 
